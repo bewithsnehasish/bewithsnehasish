@@ -189,7 +189,7 @@ def render(theme_name: str, theme: dict, info: list[list[tuple[str, str]]]) -> s
     ]
 
     # Left column: the animated logo ring.
-    out.append(logo_block(theme_name, PAD + LEFT_W / 2, PAD + content_h / 2, LEFT_W))
+    out.append(logo_block(theme_name, PAD + LEFT_W / 2, PAD + content_h / 2))
 
     # Right column: key/value lines with dotted leaders.
     x = PAD + LEFT_W + GAP
@@ -237,3 +237,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+

@@ -10,6 +10,7 @@ on:
     paths:
       - "scripts/render_card.py"
       - "scripts/logo_anim.py"
+      - "scripts/logo_ascii.py"
       - "scripts/stack_icons.py"
       - ".github/workflows/profile-card.yml"
 
