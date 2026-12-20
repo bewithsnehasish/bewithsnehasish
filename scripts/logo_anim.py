@@ -16,12 +16,12 @@ FADE = 0.7  # seconds of cross-fade at each end of a slot
 CHAR_W, LINE_H, FONT = 5.4, 10.4, 9
 
 THEMES = {
-    "dark": dict(ink="#cdd6f4"),
-    "light": dict(ink="#4c4f69"),
+    "dark": dict(ink="#cdd6f4", ring="#45475a", arc="#89b4fa"),
+    "light": dict(ink="#4c4f69", ring="#c9cff0", arc="#1e66f5"),
 }
 
 
-def logo_block(theme_name: str, cx: float, cy: float) -> str:
+def logo_block(theme_name: str, cx: float, cy: float, size: float = 300) -> str:
     theme = THEMES[theme_name]
     total = len(SEQ) * SLOT
     fade = FADE / total
@@ -34,7 +34,21 @@ def logo_block(theme_name: str, cx: float, cy: float) -> str:
     x = cx - art_w / 2
     y0 = cy - art_h / 2 + LINE_H * 0.8
 
-    out = [f'<g fill="{theme["ink"]}" font-size="{FONT}">']
+    out = [f'<g transform="translate({cx:.1f} {cy:.1f})">']
+    # Dotted orbit and a rotating arc behind the art.
+    out.append(
+        f'<circle r="{size * 0.475:.1f}" fill="none" stroke="{theme["ring"]}" '
+        f'stroke-width="1.2" stroke-dasharray="1 6" stroke-linecap="round"/>'
+    )
+    out.append(
+        f'<circle r="{size * 0.44:.1f}" fill="none" stroke="{theme["arc"]}" stroke-width="2" '
+        f'stroke-dasharray="{size * 0.46:.1f} {size * 2:.1f}" stroke-linecap="round">'
+        f'<animateTransform attributeName="transform" type="rotate" from="0" to="360" '
+        f'dur="16s" repeatCount="indefinite"/></circle>'
+    )
+    out.append("</g>")
+
+    out.append(f'<g fill="{theme["ink"]}" font-size="{FONT}">')
     for i, name in enumerate(SEQ):
         begin = i * SLOT
         out.append('<g opacity="0">')

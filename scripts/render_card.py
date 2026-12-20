@@ -22,7 +22,7 @@ JOINED = date(2023, 5, 15)
 WIDTH = 62  # columns of info text on the right
 PAD = 28
 GAP = 28
-LEFT_W = 260  # animated logo ring on the left
+LEFT_W = 300  # animated logo ring on the left
 INFO_FONT, INFO_CHAR_W, INFO_LINE = 14, 8.4, 18.5
 PAL_W, PAL_H, PAL_TOP = 24, 14, 12
 STAT_SPLIT = 36
@@ -189,7 +189,7 @@ def render(theme_name: str, theme: dict, info: list[list[tuple[str, str]]]) -> s
     ]
 
     # Left column: the animated logo ring.
-    out.append(logo_block(theme_name, PAD + LEFT_W / 2, PAD + content_h / 2))
+    out.append(logo_block(theme_name, PAD + LEFT_W / 2, PAD + content_h / 2, LEFT_W))
 
     # Right column: key/value lines with dotted leaders.
     x = PAD + LEFT_W + GAP
@@ -237,4 +237,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
 
