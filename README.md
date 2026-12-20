@@ -19,7 +19,8 @@
   <a href="mailto:mandalsneh97@gmail.com">Email</a> ·
   <a href="https://www.linkedin.com/in/snehasishmandal-dev/">LinkedIn</a> ·
   <a href="https://x.com/bewithsnehasish">X</a> ·
-  <a href="https://snehonweb.tech">Portfolio</a>
+  <a href="https://snehonweb.tech">Portfolio</a> ·
+  <a href="https://github.com/opt-sneh">Work GitHub</a>
 </p>
 
 <picture>
