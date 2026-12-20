@@ -14,8 +14,9 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "assets" / "avatar.jpg"
 OUT = ROOT / "assets" / "portrait.txt"
 
-# Head-only crop of the 640x640 photo, and the outline of hair, face and collar.
-CROP = (234, 100, 444, 420)
+# Head and shoulders from the 640x640 photo with an open margin, plus the
+# outline of hair, face and collar.
+CROP = (200, 70, 480, 440)
 POLY = [
     (256, 640), (254, 330), (250, 268), (258, 200), (282, 150), (322, 120),
     (358, 111), (392, 131), (424, 168), (443, 214), (444, 258), (428, 285),
@@ -24,12 +25,12 @@ POLY = [
     (24, 499), (60, 476), (110, 448), (160, 426), (205, 409), (240, 396),
     (262, 382), (240, 332), (242, 290), (250, 262),
 ]
-COLS = 72
+COLS = 56
 CELL_ASPECT = 0.52  # matches the 5.4 x 10.4 px characters in the card
 LO, HI = 0.08, 0.86
-PREBLUR = 0.35
+PREBLUR = 0.27
 # Two scales of local contrast: broad shapes (brows, nose, smile) then fine edges.
-DETAIL = ((1.6, 1.1), (0.6, 0.5))
+DETAIL = ((1.25, 1.1), (0.47, 0.5))
 CURVE_K = 3.0
 BG_CUTOFF = 0.035
 

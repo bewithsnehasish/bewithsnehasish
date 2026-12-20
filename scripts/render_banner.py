@@ -63,7 +63,7 @@ def render(theme: dict) -> str:
 <rect x="0.5" y="0.5" width="859" height="199" rx="15.5" fill="none" stroke="{t['border']}" stroke-width="1"/>
 <text x="40" y="44" font-family="'Space Mono',monospace" font-weight="700" font-size="11" letter-spacing="3.2" fill="{t['accent']}">PROFILE</text>
 <text x="820" y="44" font-family="'Space Mono',monospace" font-weight="400" font-size="10" letter-spacing="2.4" fill="{t['dim']}" text-anchor="end">{PLACE}</text>
-<text x="38" y="126" font-family="'Doto',monospace" font-weight="700" font-size="76" letter-spacing="1" fill="{t['text']}">{NAME}</text>
+<text x="40" y="121" font-family="'Doto',monospace" font-weight="700" font-size="54" letter-spacing="2" fill="{t['text']}">{NAME}</text>
 <text x="41" y="166" font-family="'Space Mono',monospace" font-weight="400" font-size="12" letter-spacing="2.6" fill="{t['dim']}">{TAG}</text>
 </svg>
 '''

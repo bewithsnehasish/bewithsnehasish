@@ -6,8 +6,13 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/card-dark.svg?v=5">
-  <img src="./assets/card-light.svg?v=5" alt="Snehasish Mandal — profile card" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/card-dark.svg?v=6">
+  <img src="./assets/card-light.svg?v=6" alt="Snehasish Mandal - profile card" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <img src="./assets/stack-light.svg" alt="Tech stack: Arch Linux, Linux, React, Next.js, TypeScript, JavaScript, Tailwind CSS, Node.js, .NET, C#, Python, Java, Git, GitHub" width="100%">
 </picture>
 
 <picture>
