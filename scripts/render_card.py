@@ -41,7 +41,7 @@ PROFILE = [
     ("Uptime", "{uptime}"),
     ("Location", "Hyderabad, India"),
     ("Stack", "React, Next.js, TypeScript, C#/.NET"),
-    ("Tools", "Neovim, WezTerm, Docker"),
+    ("Tools", "VS Code, Git, GitHub"),
     ("Languages", "TypeScript, JavaScript, C#, Python, Java"),
     "-",
     ("- Contact", None),

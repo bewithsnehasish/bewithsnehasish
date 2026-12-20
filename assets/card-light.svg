@@ -1,84 +1,91 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="994" height="576" viewBox="0 0 994 576" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace">
+<svg xmlns="http://www.w3.org/2000/svg" width="994" height="649" viewBox="0 0 994 649" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace">
 <style>text { white-space: pre; }</style>
-<rect width="994" height="576" rx="15" fill="#eff1f5"/>
+<rect width="994" height="649" rx="15" fill="#eff1f5"/>
 <g fill="#4c4f69" font-size="9">
 <text x="28" y="36.3" textLength="388.8" lengthAdjust="spacing">                                                                        </text>
 <text x="28" y="46.7" textLength="388.8" lengthAdjust="spacing">                                                                        </text>
-<text x="28" y="57.1" textLength="388.8" lengthAdjust="spacing">                                      %+-::-%                           </text>
-<text x="28" y="67.5" textLength="388.8" lengthAdjust="spacing">                               @%%%%##*=#%=--:**                        </text>
-<text x="28" y="77.9" textLength="388.8" lengthAdjust="spacing">                            @*+@%%***%%%**#+###-+%                      </text>
-<text x="28" y="88.3" textLength="388.8" lengthAdjust="spacing">                          @#%##%%%%*%@@%@%@*##*##***#                   </text>
-<text x="28" y="98.7" textLength="388.8" lengthAdjust="spacing">                        @@@%@@@@@@%% @%@@@%#@%#%@###%%@                 </text>
-<text x="28" y="109.1" textLength="388.8" lengthAdjust="spacing">                      @  @@@@@ @@@@@@@%%@ %@@@ @###@%%+#                </text>
-<text x="28" y="119.5" textLength="388.8" lengthAdjust="spacing">                              @@@@@%%@@@%@@@@@%@   @@%##*%              </text>
-<text x="28" y="129.9" textLength="388.8" lengthAdjust="spacing">                             @@@@@@ @@%@@  @@@@@%%% @@%#@@%@            </text>
-<text x="28" y="140.3" textLength="388.8" lengthAdjust="spacing">                            @@    @@@@@@@@%%@@@@@@@@%@@@ @@%%           </text>
-<text x="28" y="150.7" textLength="388.8" lengthAdjust="spacing">                            @               @@@@@@@@@@@@%%%%##          </text>
-<text x="28" y="161.1" textLength="388.8" lengthAdjust="spacing">                 @                      @@@@@  @@@@@  #%%@%%%#          </text>
-<text x="28" y="171.5" textLength="388.8" lengthAdjust="spacing">                        @@@%%###**#%%@@    @##@@@@@%%%%%%%%@@@@         </text>
-<text x="28" y="181.9" textLength="388.8" lengthAdjust="spacing">                     %++++=====--:---==+*#%%@%%%%%%%%@@@@ @@@@@         </text>
-<text x="28" y="192.3" textLength="388.8" lengthAdjust="spacing">                    *--==----:-::::::::----=**#%%@@  @@%%%%%@%@@        </text>
-<text x="28" y="202.7" textLength="388.8" lengthAdjust="spacing">                  #=-------:::::::::::::::::--==*#%@@@%@@@@@@@@@@@      </text>
-<text x="28" y="213.1" textLength="388.8" lengthAdjust="spacing">               @ *--------------:::::::::::::--==+*#@@       @%@@@      </text>
-<text x="28" y="223.5" textLength="388.8" lengthAdjust="spacing">             @  #=---------::::-::::::::::::::---==+#%     @%@@@        </text>
-<text x="28" y="233.9" textLength="388.8" lengthAdjust="spacing">            @%@@=-----------:::::::::::::::::::::--=+*@@   @%%%@        </text>
-<text x="28" y="244.3" textLength="388.8" lengthAdjust="spacing">             % +-------:::::::::::::::::::::::::::::-+##@               </text>
-<text x="28" y="254.7" textLength="388.8" lengthAdjust="spacing">              @=%@@%%%%#**==---:::::::::::::::::::::-:-=#@%@  @@%@      </text>
-<text x="28" y="265.1" textLength="388.8" lengthAdjust="spacing">              =**+====+*#@@@##+=--------------:--:::::::=@#%@  @@%@     </text>
-<text x="28" y="275.5" textLength="388.8" lengthAdjust="spacing">             %=+==+**+++++++**+========*#@@  @%####*+----  @#           </text>
-<text x="28" y="285.9" textLength="388.8" lengthAdjust="spacing">           @@=+=*%@@% @ @@@%**+=-::-=+#%#**++++++++*%%+-:@ @#@          </text>
-<text x="28" y="296.3" textLength="388.8" lengthAdjust="spacing">           @#=-==***+*###+*#*+=--:::-+##*######***+-=+=--% @@@          </text>
-<text x="28" y="306.7" textLength="388.8" lengthAdjust="spacing">            ===---++******+===--:::---=+%%*%@  %@% %+==--+  @% %        </text>
-<text x="28" y="317.1" textLength="388.8" lengthAdjust="spacing">           @===-:----------==--::::------=++=++++++**+---- %  #         </text>
-<text x="28" y="327.5" textLength="388.8" lengthAdjust="spacing">           #---:::::::::-===---::::::---::-=++++++=-::---:@%@-@         </text>
-<text x="28" y="337.9" textLength="388.8" lengthAdjust="spacing">          @+--:::::::--==-----:::..::-----:::::::::::-:--- @%=          </text>
-<text x="28" y="348.3" textLength="388.8" lengthAdjust="spacing">          **---:::::-++--:::--::::::::.:-=--:::::::::----=@%%:          </text>
-<text x="28" y="358.7" textLength="388.8" lengthAdjust="spacing">          =%------+##=--=+@@%*++=+*#%*-::+++=-::::::::---*%*:.          </text>
-<text x="28" y="369.1" textLength="388.8" lengthAdjust="spacing">         @=@-===+@ *--==*#####%%%@@@@@@%+=+**=--::::::---%.:-:          </text>
-<text x="28" y="379.5" textLength="388.8" lengthAdjust="spacing">         %=@=++@ %#*#%%%%%######%@   @@%*==-=++---------=%.%@           </text>
-<text x="28" y="389.9" textLength="388.8" lengthAdjust="spacing">         %= -==@@%@ @##*%**==--------=*+*#####%#=====-=-*:-@            </text>
-<text x="28" y="400.3" textLength="388.8" lengthAdjust="spacing">         @+ =--#@@     @@%#***+**##%%%@#*#%%%%%@@+****==##              </text>
-<text x="28" y="410.7" textLength="388.8" lengthAdjust="spacing">          # ==+#@@#**#%+:.:.:..:..:-=+% @@   @@@@%*++==+@               </text>
-<text x="28" y="421.1" textLength="388.8" lengthAdjust="spacing">          @ ++==*#=-:-++==-::.......:.-+@@@%#@  @%==+**#                </text>
-<text x="28" y="431.5" textLength="388.8" lengthAdjust="spacing">            #+-=-++----=+=-:::-----:::--=--==++##++**#%                 </text>
-<text x="28" y="441.9" textLength="388.8" lengthAdjust="spacing">             %===+++--==-==----:::---===----=====**#%@#                 </text>
-<text x="28" y="452.3" textLength="388.8" lengthAdjust="spacing">              #===-+===+++***++++++++==-----===+*#%% #*                 </text>
-<text x="28" y="462.7" textLength="388.8" lengthAdjust="spacing">              @@#==---=+*%%#%@@@%%###*++==+++=*#%@ %=.                  </text>
-<text x="28" y="473.1" textLength="388.8" lengthAdjust="spacing">              *@@%#=--+*===*++++%#***===-===+*%@ @+:.#                  </text>
-<text x="28" y="483.5" textLength="388.8" lengthAdjust="spacing">             ==*@ @%#**+*=-==:-:-==-------+#%@ @+::.%                   </text>
-<text x="28" y="493.9" textLength="388.8" lengthAdjust="spacing">            +===*%@@@%%%#****%#+*+*=**++#%%   #-::.%                    </text>
-<text x="28" y="504.3" textLength="388.8" lengthAdjust="spacing">   @%#+##@#@+====*%@ @@@%@%@%%%%%#%%%#%@ @  @#-:::%                     </text>
-<text x="28" y="514.7" textLength="388.8" lengthAdjust="spacing">%########%%@+==-=-=*@    @@@  @@@ @@@@    @#=#-::::-#                   </text>
-<text x="28" y="525.1" textLength="388.8" lengthAdjust="spacing">%%%########@#===-----=*@               @@%+-#  *:.:...:=#               </text>
-<text x="28" y="535.5" textLength="388.8" lengthAdjust="spacing">%%%%#######@@#=-------===+*%@@@@@@@@@%#*+=-= @@@ *=+*++#@@              </text>
-<text x="28" y="545.9" textLength="388.8" lengthAdjust="spacing">#%%%##%####%@%@*===--====++**########*++==- @%@@%@@%%@@%#%%@            </text>
+<text x="28" y="57.1" textLength="388.8" lengthAdjust="spacing">                                      %+--.:*                           </text>
+<text x="28" y="67.5" textLength="388.8" lengthAdjust="spacing">                                  @@@@%:##:....#                        </text>
+<text x="28" y="77.9" textLength="388.8" lengthAdjust="spacing">                            %@@@%+#+#*##*%%%*#*@=.                      </text>
+<text x="28" y="88.3" textLength="388.8" lengthAdjust="spacing">                          #++%@%%###@  %@%@@*%*#*#*+%@                  </text>
+<text x="28" y="98.7" textLength="388.8" lengthAdjust="spacing">                       @#@@@%@%@@%#%  @@ @@@#%@#%%@%%###                </text>
+<text x="28" y="109.1" textLength="388.8" lengthAdjust="spacing">                      @@@@ @@   @%@  % @   %% @%@ @#%#%@%@              </text>
+<text x="28" y="119.5" textLength="388.8" lengthAdjust="spacing">                        @ @    @@@  @ @%   %  @  @%%%@ @%+%             </text>
+<text x="28" y="129.9" textLength="388.8" lengthAdjust="spacing">                              @@@ @@@@  @@     @@@    @ %#*+%           </text>
+<text x="28" y="140.3" textLength="388.8" lengthAdjust="spacing">                            @@@  @  @@@@    @@    @@@@   %%@%@          </text>
+<text x="28" y="150.7" textLength="388.8" lengthAdjust="spacing">                                   @@@@      @%%@@@     @@@  @@@        </text>
+<text x="28" y="161.1" textLength="388.8" lengthAdjust="spacing">                          @             @@  @ @@    @@@@     @@@@       </text>
+<text x="28" y="171.5" textLength="388.8" lengthAdjust="spacing">                                               @@@@@@@@  @@@%%%%##      </text>
+<text x="28" y="181.9" textLength="388.8" lengthAdjust="spacing">                                                         %@@ @@%%%@     </text>
+<text x="28" y="192.3" textLength="388.8" lengthAdjust="spacing">                             @@@@           @@@      @@@@@%%%%@@        </text>
+<text x="28" y="202.7" textLength="388.8" lengthAdjust="spacing">                   @%%##**+*+++=--=+#%%@     @%%%%%%@@@@@       @@@     </text>
+<text x="28" y="213.1" textLength="388.8" lengthAdjust="spacing">                 %========----::::::----=+##%@@@@ @      @@@@@ @@@      </text>
+<text x="28" y="223.5" textLength="388.8" lengthAdjust="spacing">               @+-------:::::::::::::::::::-=++*%@@      @@@@%@@ @@     </text>
+<text x="28" y="233.9" textLength="388.8" lengthAdjust="spacing">              #=-------:--:::::::::::::::::::---=+#%@    @@@@@   @@@@   </text>
+<text x="28" y="244.3" textLength="388.8" lengthAdjust="spacing">             *----------------------::::::::::--==+*#%@           @@    </text>
+<text x="28" y="254.7" textLength="388.8" lengthAdjust="spacing">            *----===-----:------::::::::::::::::--==++#@        @@@@    </text>
+<text x="28" y="265.1" textLength="388.8" lengthAdjust="spacing">        @  @=------=-----:::::::::::::::::::::::::--==+*@       @%%%@   </text>
+<text x="28" y="275.5" textLength="388.8" lengthAdjust="spacing">        @  *--::::--:::::-:::::::::::::::..:..::::::--=*%@@     @@      </text>
+<text x="28" y="285.9" textLength="388.8" lengthAdjust="spacing">          %-=*#**++=-::...:::::::::.::::::::::::::--:::-+#%@            </text>
+<text x="28" y="296.3" textLength="388.8" lengthAdjust="spacing">          =@   @@      @#*===-:--:::::::::::......:...::..:* @%     @@@ </text>
+<text x="28" y="306.7" textLength="388.8" lengthAdjust="spacing">         #+#*=-::::-=#@   @@*+====-------=--:--:::::....:..: @@%     @@@</text>
+<text x="28" y="317.1" textLength="388.8" lengthAdjust="spacing">         =++=--=++=----=+**##*+++++==++%@       @%%#%#*=::::   @@       </text>
+<text x="28" y="327.5" textLength="388.8" lengthAdjust="spacing">        *==+*@ @@@ #@ @@%#****=----=*#@@@@%%#*++++**#%@ @+::%   #@      </text>
+<text x="28" y="337.9" textLength="388.8" lengthAdjust="spacing">       @-==+#@  #*    %%  **++=-::.-+%@%*+++=---=-::::-*%*-:#   @@      </text>
+<text x="28" y="348.3" textLength="388.8" lengthAdjust="spacing">       *=----+*+--------=+*==--::::-=+%#@@@% % @%%#%%=--++-:+    @      </text>
+<text x="28" y="358.7" textLength="388.8" lengthAdjust="spacing">       ===--::-=++****+=------::::-----+#*+-#@  %#@    *=--::      @    </text>
+<text x="28" y="369.1" textLength="388.8" lengthAdjust="spacing">      #===-::::::.::.::--==---::::----:::=*#+=+++====+*#=--::@ @  %     </text>
+<text x="28" y="379.5" textLength="388.8" lengthAdjust="spacing">      =---:::::.....::-+++=--:....::---::..:=**#####+=-::::::%@  +*     </text>
+<text x="28" y="389.9" textLength="388.8" lengthAdjust="spacing">      ---:::.....::-===--=--::......:-=--:............:::::-:@  #+#     </text>
+<text x="28" y="400.3" textLength="388.8" lengthAdjust="spacing">     +---:::..::-=+*+=-::---:.....:.::::===-...........------    =%     </text>
+<text x="28" y="410.7" textLength="388.8" lengthAdjust="spacing">    @-*-:--:::-+%@*=:-=+#@%+==----=--...:=++=-::.....:.:----=  %-.@     </text>
+<text x="28" y="421.1" textLength="388.8" lengthAdjust="spacing">    #=@==----+@ %-:-==*  @%%%%##%@    *--+*##+=-:::::.:::--=#@%-..      </text>
+<text x="28" y="431.5" textLength="388.8" lengthAdjust="spacing">    *= =+=+*@  *--=+*%@@@@@@           @*==+#%+=--::-::::--=@-.==:      </text>
+<text x="28" y="441.9" textLength="388.8" lengthAdjust="spacing">    *= =**@  @%#@@@    @@%%%%%%@       @#+===+##=======----= ..         </text>
+<text x="28" y="452.3" textLength="388.8" lengthAdjust="spacing">   @*- -=+% @ @  @%%# %#*=----=--===+*#*#%%#%##@@+==========#.%         </text>
+<text x="28" y="462.7" textLength="388.8" lengthAdjust="spacing">    *= -::*            @@%%%%%%######%@*+#@@@%@@  #+*#**++=#%*          </text>
+<text x="28" y="473.1" textLength="388.8" lengthAdjust="spacing">    %+ =:-*         @+==--=:.-==++#%           @@  @###**++%            </text>
+<text x="28" y="483.5" textLength="388.8" lengthAdjust="spacing">     # +=+*%  #=-=*#*...............--%            @*+++++#             </text>
+<text x="28" y="493.9" textLength="388.8" lengthAdjust="spacing">     @ **==+%%+:::-+++++--:..:........++   @##@    %=++#*#@             </text>
+<text x="28" y="504.3" textLength="388.8" lengthAdjust="spacing">       @*----#*-::-=**+-:::::----::.:---==--=++*#%%=+###%@              </text>
+<text x="28" y="514.7" textLength="388.8" lengthAdjust="spacing">        @+===#++--====++=-::-:::::::--===----===+=+*#@%@ %              </text>
+<text x="28" y="525.1" textLength="388.8" lengthAdjust="spacing">         @==+++*====++++***+++==++****+-------=-=+*%@@  @*              </text>
+<text x="28" y="535.5" textLength="388.8" lengthAdjust="spacing">          @**--=--==*#%  @@@@@@@%%%****+==-=++-=*%@@   #.               </text>
+<text x="28" y="545.9" textLength="388.8" lengthAdjust="spacing">         @  @*=-:-:=*#%%%@@      @@ @%#+=+*+++*%@    #:.+               </text>
+<text x="28" y="556.3" textLength="388.8" lengthAdjust="spacing">         #%   @*==+##+==-*+--:+%%++====---=-=*%    %:..:                </text>
+<text x="28" y="566.7" textLength="388.8" lengthAdjust="spacing">        =-*%    %%*#*#=--=-:-..-===:--::::=#%    %=...:                 </text>
+<text x="28" y="577.1" textLength="388.8" lengthAdjust="spacing">       *---+%     @@@%**###%%*+*+*++#*++% @     *:...=                  </text>
+<text x="28" y="587.5" textLength="388.8" lengthAdjust="spacing">#%% @% +--=-#@       @@@@@%@@@%%%@%@@%@        +..:.#                   </text>
+<text x="28" y="597.9" textLength="388.8" lengthAdjust="spacing">##%%@% +-=-=--+@             @  @@@         @**-....*                   </text>
+<text x="28" y="608.3" textLength="388.8" lengthAdjust="spacing">%%%%%@ #===----=#@                         %+=  :..:...:#               </text>
+<text x="28" y="618.7" textLength="388.8" lengthAdjust="spacing">%%%%%%  *====-----=+%%@               @@%%+=-    @=.::.....*            </text>
 </g>
 <g font-size="14">
-<text x="444.8" y="132.6" textLength="520.8" lengthAdjust="spacing"><tspan fill="#4c4f69">snehasish@bewithsnehasish </tspan><tspan fill="#9ca0b0">------------------------------------</tspan></text>
-<text x="444.8" y="151.1" textLength="520.8" lengthAdjust="spacing"><tspan fill="#9ca0b0">. </tspan><tspan fill="#8839ef">OS</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> .................................</tspan><tspan fill="#1e66f5"> Arch Linux, Windows 11</tspan></text>
-<text x="444.8" y="169.6" textLength="520.8" lengthAdjust="spacing"><tspan fill="#9ca0b0">. </tspan><tspan fill="#8839ef">Role</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> .................................</tspan><tspan fill="#1e66f5"> Full-Stack Developer</tspan></text>
-<text x="444.8" y="188.1" textLength="520.8" lengthAdjust="spacing"><tspan fill="#9ca0b0">. </tspan><tspan fill="#8839ef">Uptime</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> ..........................</tspan><tspan fill="#1e66f5"> 3 years, 7 months, 5 days</tspan></text>
-<text x="444.8" y="206.6" textLength="520.8" lengthAdjust="spacing"><tspan fill="#9ca0b0">. </tspan><tspan fill="#8839ef">Location</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> .................................</tspan><tspan fill="#1e66f5"> Hyderabad, India</tspan></text>
-<text x="444.8" y="225.1" textLength="520.8" lengthAdjust="spacing"><tspan fill="#9ca0b0">. </tspan><tspan fill="#8839ef">Stack</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> .................</tspan><tspan fill="#1e66f5"> React, Next.js, TypeScript, C#/.NET</tspan></text>
-<text x="444.8" y="243.6" textLength="520.8" lengthAdjust="spacing"><tspan fill="#9ca0b0">. </tspan><tspan fill="#8839ef">Tools</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> .............................</tspan><tspan fill="#1e66f5"> Neovim, WezTerm, Docker</tspan></text>
-<text x="444.8" y="262.1" textLength="520.8" lengthAdjust="spacing"><tspan fill="#9ca0b0">. </tspan><tspan fill="#8839ef">Languages</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> ........</tspan><tspan fill="#1e66f5"> TypeScript, JavaScript, C#, Python, Java</tspan></text>
-<text x="444.8" y="280.6" textLength="8.4" lengthAdjust="spacing"><tspan fill="#9ca0b0">.</tspan></text>
-<text x="444.8" y="299.1" textLength="520.8" lengthAdjust="spacing"><tspan fill="#4c4f69">- Contact </tspan><tspan fill="#9ca0b0">----------------------------------------------------</tspan></text>
-<text x="444.8" y="317.6" textLength="520.8" lengthAdjust="spacing"><tspan fill="#9ca0b0">. </tspan><tspan fill="#8839ef">Email</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> ..............................</tspan><tspan fill="#1e66f5"> mandalsneh97@gmail.com</tspan></text>
-<text x="444.8" y="336.1" textLength="520.8" lengthAdjust="spacing"><tspan fill="#9ca0b0">. </tspan><tspan fill="#8839ef">LinkedIn</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> ...........................</tspan><tspan fill="#1e66f5"> in/snehasishmandal-dev</tspan></text>
-<text x="444.8" y="354.6" textLength="520.8" lengthAdjust="spacing"><tspan fill="#9ca0b0">. </tspan><tspan fill="#8839ef">X</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> ........................................</tspan><tspan fill="#1e66f5"> @bewithsnehasish</tspan></text>
-<text x="444.8" y="373.1" textLength="8.4" lengthAdjust="spacing"><tspan fill="#9ca0b0">.</tspan></text>
-<text x="444.8" y="391.6" textLength="520.8" lengthAdjust="spacing"><tspan fill="#4c4f69">- GitHub Stats </tspan><tspan fill="#9ca0b0">-----------------------------------------------</tspan></text>
-<text x="444.8" y="410.1" textLength="520.8" lengthAdjust="spacing"><tspan fill="#9ca0b0">. </tspan><tspan fill="#8839ef">Repos</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> ........................</tspan><tspan fill="#1e66f5"> 58</tspan><tspan fill="#4c4f69"> | </tspan><tspan fill="#8839ef">Stars</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> ..............</tspan><tspan fill="#1e66f5"> 3</tspan></text>
-<text x="444.8" y="428.6" textLength="520.8" lengthAdjust="spacing"><tspan fill="#9ca0b0">. </tspan><tspan fill="#8839ef">Commits</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> ...................</tspan><tspan fill="#1e66f5"> 1,501</tspan><tspan fill="#4c4f69"> | </tspan><tspan fill="#8839ef">Followers</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> .........</tspan><tspan fill="#1e66f5"> 18</tspan></text>
+<text x="444.8" y="169.0" textLength="520.8" lengthAdjust="spacing"><tspan fill="#4c4f69">snehasish@bewithsnehasish </tspan><tspan fill="#9ca0b0">------------------------------------</tspan></text>
+<text x="444.8" y="187.5" textLength="520.8" lengthAdjust="spacing"><tspan fill="#9ca0b0">. </tspan><tspan fill="#8839ef">OS</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> .................................</tspan><tspan fill="#1e66f5"> Arch Linux, Windows 11</tspan></text>
+<text x="444.8" y="206.0" textLength="520.8" lengthAdjust="spacing"><tspan fill="#9ca0b0">. </tspan><tspan fill="#8839ef">Role</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> .................................</tspan><tspan fill="#1e66f5"> Full-Stack Developer</tspan></text>
+<text x="444.8" y="224.5" textLength="520.8" lengthAdjust="spacing"><tspan fill="#9ca0b0">. </tspan><tspan fill="#8839ef">Uptime</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> ..........................</tspan><tspan fill="#1e66f5"> 3 years, 7 months, 5 days</tspan></text>
+<text x="444.8" y="243.0" textLength="520.8" lengthAdjust="spacing"><tspan fill="#9ca0b0">. </tspan><tspan fill="#8839ef">Location</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> .................................</tspan><tspan fill="#1e66f5"> Hyderabad, India</tspan></text>
+<text x="444.8" y="261.5" textLength="520.8" lengthAdjust="spacing"><tspan fill="#9ca0b0">. </tspan><tspan fill="#8839ef">Stack</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> .................</tspan><tspan fill="#1e66f5"> React, Next.js, TypeScript, C#/.NET</tspan></text>
+<text x="444.8" y="280.0" textLength="520.8" lengthAdjust="spacing"><tspan fill="#9ca0b0">. </tspan><tspan fill="#8839ef">Tools</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> ................................</tspan><tspan fill="#1e66f5"> VS Code, Git, GitHub</tspan></text>
+<text x="444.8" y="298.5" textLength="520.8" lengthAdjust="spacing"><tspan fill="#9ca0b0">. </tspan><tspan fill="#8839ef">Languages</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> ........</tspan><tspan fill="#1e66f5"> TypeScript, JavaScript, C#, Python, Java</tspan></text>
+<text x="444.8" y="317.0" textLength="8.4" lengthAdjust="spacing"><tspan fill="#9ca0b0">.</tspan></text>
+<text x="444.8" y="335.5" textLength="520.8" lengthAdjust="spacing"><tspan fill="#4c4f69">- Contact </tspan><tspan fill="#9ca0b0">----------------------------------------------------</tspan></text>
+<text x="444.8" y="354.0" textLength="520.8" lengthAdjust="spacing"><tspan fill="#9ca0b0">. </tspan><tspan fill="#8839ef">Email</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> ..............................</tspan><tspan fill="#1e66f5"> mandalsneh97@gmail.com</tspan></text>
+<text x="444.8" y="372.5" textLength="520.8" lengthAdjust="spacing"><tspan fill="#9ca0b0">. </tspan><tspan fill="#8839ef">LinkedIn</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> ...........................</tspan><tspan fill="#1e66f5"> in/snehasishmandal-dev</tspan></text>
+<text x="444.8" y="391.0" textLength="520.8" lengthAdjust="spacing"><tspan fill="#9ca0b0">. </tspan><tspan fill="#8839ef">X</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> ........................................</tspan><tspan fill="#1e66f5"> @bewithsnehasish</tspan></text>
+<text x="444.8" y="409.5" textLength="8.4" lengthAdjust="spacing"><tspan fill="#9ca0b0">.</tspan></text>
+<text x="444.8" y="428.0" textLength="520.8" lengthAdjust="spacing"><tspan fill="#4c4f69">- GitHub Stats </tspan><tspan fill="#9ca0b0">-----------------------------------------------</tspan></text>
+<text x="444.8" y="446.5" textLength="520.8" lengthAdjust="spacing"><tspan fill="#9ca0b0">. </tspan><tspan fill="#8839ef">Repos</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> ........................</tspan><tspan fill="#1e66f5"> 58</tspan><tspan fill="#4c4f69"> | </tspan><tspan fill="#8839ef">Stars</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> ..............</tspan><tspan fill="#1e66f5"> 3</tspan></text>
+<text x="444.8" y="465.0" textLength="520.8" lengthAdjust="spacing"><tspan fill="#9ca0b0">. </tspan><tspan fill="#8839ef">Commits</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> ...................</tspan><tspan fill="#1e66f5"> 1,499</tspan><tspan fill="#4c4f69"> | </tspan><tspan fill="#8839ef">Followers</tspan><tspan fill="#4c4f69">:</tspan><tspan fill="#9ca0b0"> .........</tspan><tspan fill="#1e66f5"> 18</tspan></text>
 </g>
 <g>
-<rect x="461.6" y="445.1" width="24" height="14" fill="#5c5f77"/>
-<rect x="485.6" y="445.1" width="24" height="14" fill="#d20f39"/>
-<rect x="509.6" y="445.1" width="24" height="14" fill="#40a02b"/>
-<rect x="533.6" y="445.1" width="24" height="14" fill="#df8e1d"/>
-<rect x="557.6" y="445.1" width="24" height="14" fill="#1e66f5"/>
-<rect x="581.6" y="445.1" width="24" height="14" fill="#8839ef"/>
-<rect x="605.6" y="445.1" width="24" height="14" fill="#179299"/>
-<rect x="629.6" y="445.1" width="24" height="14" fill="#acb0be"/>
+<rect x="461.6" y="481.5" width="24" height="14" fill="#5c5f77"/>
+<rect x="485.6" y="481.5" width="24" height="14" fill="#d20f39"/>
+<rect x="509.6" y="481.5" width="24" height="14" fill="#40a02b"/>
+<rect x="533.6" y="481.5" width="24" height="14" fill="#df8e1d"/>
+<rect x="557.6" y="481.5" width="24" height="14" fill="#1e66f5"/>
+<rect x="581.6" y="481.5" width="24" height="14" fill="#8839ef"/>
+<rect x="605.6" y="481.5" width="24" height="14" fill="#179299"/>
+<rect x="629.6" y="481.5" width="24" height="14" fill="#acb0be"/>
 </g></svg>
