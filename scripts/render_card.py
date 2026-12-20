@@ -25,7 +25,12 @@ INFO_FONT, INFO_CHAR_W, INFO_LINE = 14, 8.4, 18.5
 PAL_W, PAL_H, PAL_TOP = 24, 14, 12
 STAT_SPLIT = 36
 
-RAMP = " .:-=+*#%@"
+# Digits 0-9 in portrait.txt pick a character; 0 is always blank background.
+# Light mode reverses the ink so the face stays readable on a pale card.
+RAMPS = {
+    "dark": " .:-=+*#%@",
+    "light": " @%#*+=-:.",
+}
 
 # Rows of the info panel. Strings are keys, None marks a section rule,
 # blank entries disappear, "{...}" placeholders are filled in later.
@@ -52,13 +57,11 @@ PROFILE = [
 THEMES = {
     "dark": dict(
         bg="#1e1e2e", text="#cdd6f4", key="#cba6f7", value="#89b4fa", dim="#6c7086",
-        invert=False,
         palette=["#45475a", "#f38ba8", "#a6e3a1", "#f9e2af",
                  "#89b4fa", "#cba6f7", "#94e2d5", "#bac2de"],
     ),
     "light": dict(
         bg="#eff1f5", text="#4c4f69", key="#8839ef", value="#1e66f5", dim="#9ca0b0",
-        invert=True,
         palette=["#5c5f77", "#d20f39", "#40a02b", "#df8e1d",
                  "#1e66f5", "#8839ef", "#179299", "#acb0be"],
     ),
@@ -174,9 +177,9 @@ def info_lines(stats: dict, today: date) -> list[list[tuple[str, str]]]:
     return lines
 
 
-def invert_ascii(line: str) -> str:
-    last = len(RAMP) - 1
-    return "".join(RAMP[last - RAMP.index(ch)] if ch in RAMP[1:] else ch for ch in line)
+def portrait_lines(digits: list[str], theme: str) -> list[str]:
+    ramp = RAMPS[theme]
+    return ["".join(ramp[int(d)] for d in line) for line in digits]
 
 
 def render(theme: dict, portrait: list[str], info: list[list[tuple[str, str]]]) -> str:
@@ -202,8 +205,6 @@ def render(theme: dict, portrait: list[str], info: list[list[tuple[str, str]]]) 
     y0 = PAD + (content_h - ascii_h) / 2 + ASCII_LINE * 0.8
     out.append(f'<g fill="{theme["text"]}" font-size="{ASCII_FONT}">')
     for i, line in enumerate(portrait):
-        if theme["invert"]:
-            line = invert_ascii(line)
         line = line.ljust(ascii_cols)
         out.append(
             f'<text x="{PAD}" y="{y0 + i * ASCII_LINE:.1f}" textLength="{ascii_w:.1f}" '
@@ -248,11 +249,11 @@ def main() -> None:
         stats = fetch_stats(token)
     print("stats:", stats)
 
-    portrait = (ROOT / "assets" / "portrait.txt").read_text(encoding="utf-8").splitlines()
+    digits = (ROOT / "assets" / "portrait.txt").read_text(encoding="utf-8").splitlines()
     info = info_lines(stats, date.today())
     for name, theme in THEMES.items():
         path = ROOT / "assets" / f"card-{name}.svg"
-        path.write_text(render(theme, portrait, info), encoding="utf-8")
+        path.write_text(render(theme, portrait_lines(digits, name), info), encoding="utf-8")
         print("wrote", path.relative_to(ROOT))
 
 
