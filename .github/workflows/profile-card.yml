@@ -9,7 +9,8 @@ on:
     branches: [main]
     paths:
       - "scripts/render_card.py"
-      - "assets/portrait.txt"
+      - "scripts/logo_anim.py"
+      - "scripts/stack_icons.py"
       - ".github/workflows/profile-card.yml"
 
 permissions:

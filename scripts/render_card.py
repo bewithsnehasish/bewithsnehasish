@@ -13,6 +13,8 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 from xml.sax.saxutils import escape
 
+from logo_anim import logo_block
+
 ROOT = Path(__file__).resolve().parent.parent
 LOGIN = "bewithsnehasish"
 JOINED = date(2023, 5, 15)
@@ -20,17 +22,10 @@ JOINED = date(2023, 5, 15)
 WIDTH = 62  # columns of info text on the right
 PAD = 28
 GAP = 28
-ASCII_FONT, ASCII_CHAR_W, ASCII_LINE = 9, 5.4, 10.4
+LEFT_W = 260  # animated logo ring on the left
 INFO_FONT, INFO_CHAR_W, INFO_LINE = 14, 8.4, 18.5
 PAL_W, PAL_H, PAL_TOP = 24, 14, 12
 STAT_SPLIT = 36
-
-# Digits 0-9 in portrait.txt pick a character; 0 is always blank background.
-# Light mode reverses the ink so the face stays readable on a pale card.
-RAMPS = {
-    "dark": " .:-=+*#%@",
-    "light": " @%#*+=-:.",
-}
 
 # Rows of the info panel. Strings are keys, None marks a section rule,
 # blank entries disappear, "{...}" placeholders are filled in later.
@@ -177,20 +172,12 @@ def info_lines(stats: dict, today: date) -> list[list[tuple[str, str]]]:
     return lines
 
 
-def portrait_lines(digits: list[str], theme: str) -> list[str]:
-    ramp = RAMPS[theme]
-    return ["".join(ramp[int(d)] for d in line) for line in digits]
-
-
-def render(theme: dict, portrait: list[str], info: list[list[tuple[str, str]]]) -> str:
-    ascii_cols = max(len(line) for line in portrait)
-    ascii_w = ascii_cols * ASCII_CHAR_W
-    ascii_h = len(portrait) * ASCII_LINE
+def render(theme_name: str, theme: dict, info: list[list[tuple[str, str]]]) -> str:
     info_w = WIDTH * INFO_CHAR_W
     info_h = len(info) * INFO_LINE
     palette_h = PAL_TOP + PAL_H
-    content_h = max(ascii_h, info_h + palette_h)
-    width = round(PAD * 2 + ascii_w + GAP + info_w)
+    content_h = max(LEFT_W, info_h + palette_h)
+    width = round(PAD * 2 + LEFT_W + GAP + info_w)
     height = round(PAD * 2 + content_h)
 
     colours = {k: theme[k] for k in ("text", "key", "value", "dim")}
@@ -201,19 +188,11 @@ def render(theme: dict, portrait: list[str], info: list[list[tuple[str, str]]]) 
         f'<rect width="{width}" height="{height}" rx="15" fill="{theme["bg"]}"/>',
     ]
 
-    # Left column: the ASCII portrait, centred vertically.
-    y0 = PAD + (content_h - ascii_h) / 2 + ASCII_LINE * 0.8
-    out.append(f'<g fill="{theme["text"]}" font-size="{ASCII_FONT}">')
-    for i, line in enumerate(portrait):
-        line = line.ljust(ascii_cols)
-        out.append(
-            f'<text x="{PAD}" y="{y0 + i * ASCII_LINE:.1f}" textLength="{ascii_w:.1f}" '
-            f'lengthAdjust="spacing">{escape(line)}</text>'
-        )
-    out.append("</g>")
+    # Left column: the animated logo ring.
+    out.append(logo_block(theme_name, PAD + LEFT_W / 2, PAD + content_h / 2, LEFT_W))
 
     # Right column: key/value lines with dotted leaders.
-    x = PAD + ascii_w + GAP
+    x = PAD + LEFT_W + GAP
     y1 = PAD + (content_h - (info_h + palette_h)) / 2 + INFO_LINE * 0.8
     out.append(f'<g font-size="{INFO_FONT}">')
     for i, spans in enumerate(info):
@@ -249,11 +228,10 @@ def main() -> None:
         stats = fetch_stats(token)
     print("stats:", stats)
 
-    digits = (ROOT / "assets" / "portrait.txt").read_text(encoding="utf-8").splitlines()
     info = info_lines(stats, date.today())
     for name, theme in THEMES.items():
         path = ROOT / "assets" / f"card-{name}.svg"
-        path.write_text(render(theme, portrait_lines(digits, name), info), encoding="utf-8")
+        path.write_text(render(name, theme, info), encoding="utf-8")
         print("wrote", path.relative_to(ROOT))
 
 
