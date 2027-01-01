@@ -6,8 +6,8 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/card-dark.svg?v=22">
-  <img src="./assets/card-light.svg?v=22" alt="Snehasish Mandal - profile card" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/card-dark.svg?v=23">
+  <img src="./assets/card-light.svg?v=23" alt="Snehasish Mandal - profile card" width="100%">
 </picture>
 
 <picture>
